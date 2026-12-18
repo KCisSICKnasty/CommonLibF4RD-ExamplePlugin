@@ -1,7 +1,7 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "author": "kcissicknasty",
-  "game": "fo4",
+  "game": "Fallout4",
   "runtime_targets": [
     "OG",
     "NG",
@@ -10,5 +10,22 @@
   "template_role": "f4se_plugin_scaffold",
   "toolchain_cmake": "F:/Claude/Script Library/LIBnasty/native/sicknasty_toolchain.cmake",
   "zero_comment_standard": true,
-  "outputs_dir": "F:/Claude/Claude outputs"
+  "outputs_dir": "F:/Claude/Claude outputs",
+  "fork_repo": "KCisSICKnasty/CommonLibF4RD-ExamplePlugin",
+  "upstream_branch": "main",
+  "role": "F4SE multi-runtime plugin template for SICKnasty Suite native DLLs",
+  "suite_targets": [
+    "FCOMiC",
+    "Coyote-Tobacco-Chew"
+  ],
+  "read_only_default": true,
+  "env_overrides": {
+    "fo4_root": "LIBNASTY_FO4_ROOT",
+    "mo2_root": "LIBNASTY_MO2_ROOT",
+    "xedit_exe": "LIBNASTY_XEDIT",
+    "papyrus_compiler": "LIBNASTY_PAPYRUS_COMPILER",
+    "outputs_root": "LIBNASTY_OUTPUTS_ROOT",
+    "script_library": "LIBNASTY_SCRIPT_LIBRARY",
+    "duckdb_index": "LIBNASTY_DUCKDB"
+  }
 }
